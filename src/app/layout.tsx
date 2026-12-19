@@ -43,7 +43,7 @@ const organizationJsonLd = {
   "@type": "Organization",
   name: siteName,
   url: siteUrl,
-  logo: `${siteUrl}/hero-image.jpg`,
+  logo: `${siteUrl}/logo.png`,
   description: defaultDescription,
   areaServed: "MA",
   address: { "@type": "PostalAddress", addressCountry: "MA" },
